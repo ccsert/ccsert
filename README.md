@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg" />
-  <img src="assets/profile-hero-dark.svg" width="100%" alt="ccsert — Turning complex engineering work into tools people can actually use." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.png" />
+  <img src="assets/profile-hero-dark.png" width="100%" alt="ccsert — Turning complex engineering work into tools people can actually use." />
 </picture>
 
 <p align="center">
