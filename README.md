@@ -22,13 +22,13 @@
   <tr>
     <td>
       <p><sub>01 / UNIVERSAL ARTIFACT REGISTRY</sub></p>
-      <h3><a href="https://github.com/ccsert/arka">Arka</a> &nbsp;<code>v1.0.0-rc.2</code></h3>
+      <h3><a href="https://github.com/ccsert/arka">Arka</a></h3>
       <p>
         <strong>One Go binary. 26 artifact formats. PostgreSQL-native speed.</strong><br />
-        A clean-room, cloud-native universal artifact registry engineered as a drop-in replacement for <strong>Sonatype Nexus Repository 3</strong> — single micro-kernel, 26/26 official native CLIs verified, 35 MiB idle RSS, S3/RustFS/Azure/FS zero-copy offloading, isolated Syft+Grype supply-chain scanner, and zero-downtime Nexus 3 cutover.
+        A clean-room, cloud-native universal artifact registry engineered as a drop-in replacement for <strong>Sonatype Nexus Repository 3</strong> — single micro-kernel, 26/26 official native CLIs verified, 35 MiB idle RSS, S3/RustFS/Azure/GCS/FS zero-copy offloading, keyless CI Workload OIDC, OCI 1.1 Referrers &amp; immutable build promotion, isolated Syft+Grype scanner with SPDX license gate, Webhook 2.0 outbox, and Nexus 3 / Artifactory / Harbor migration.
       </p>
       <p>
-        <code>Go 1.26</code> &nbsp;<code>PostgreSQL 16</code> &nbsp;<code>S3 / RustFS / Azure</code> &nbsp;<code>React 19</code> &nbsp;<code>OpenAPI 3.1</code> &nbsp;<code>Apache-2.0</code>
+        <code>Go</code> &nbsp;<code>PostgreSQL</code> &nbsp;<code>S3 / Azure / GCS</code> &nbsp;<code>React</code> &nbsp;<code>OpenAPI 3.1</code> &nbsp;<code>Apache-2.0</code>
       </p>
       <p>
         <a href="https://github.com/ccsert/arka">Repository</a> &middot;
@@ -81,7 +81,7 @@
         <strong>Don't just read — try the idea.</strong><br />
         My personal workbench and interactive playground: an in-browser terminal, four hands-on project demos, engineering case studies, and automated GitHub fact-drift checks.
       </p>
-      <p><code>Next.js 16</code> &nbsp;<code>React 19</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Motion</code></p>
+      <p><code>Next.js</code> &nbsp;<code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Motion</code></p>
     </td>
   </tr>
 </table>
@@ -117,8 +117,8 @@
   <sub>CORE TOOLBOX</sub>
   <br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Crust%2Cts%2Cpy%2Creact%2Cnextjs%2Cdocker%2Cpostgres%2Ckubernetes%2Clinux&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Crust%2Cts%2Cpy%2Creact%2Cnextjs%2Cdocker%2Cpostgres%2Ckubernetes%2Clinux&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=go%2Crust%2Cts%2Cpy%2Creact%2Cnextjs%2Cdocker%2Cpostgres%2Ckubernetes%2Clinux&amp;theme=dark" alt="Go, Rust, TypeScript, Python, React, Next.js, Docker, PostgreSQL, Kubernetes, and Linux" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cgo%2Crust%2Cts%2Cpy%2Cspring%2Creact%2Cnextjs%2Cdocker%2Cpostgres%2Ckubernetes%2Clinux&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cgo%2Crust%2Cts%2Cpy%2Cspring%2Creact%2Cnextjs%2Cdocker%2Cpostgres%2Ckubernetes%2Clinux&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cgo%2Crust%2Cts%2Cpy%2Cspring%2Creact%2Cnextjs%2Cdocker%2Cpostgres%2Ckubernetes%2Clinux&amp;theme=dark" alt="Java, Go, Rust, TypeScript, Python, Spring, React, Next.js, Docker, PostgreSQL, Kubernetes, and Linux" />
   </picture>
 </div>
